@@ -1,0 +1,10 @@
+JSqlParser complex-only: SELECT 0/1
+JSqlParser complex-only: JOIN 0/1
+JSqlParser complex-only: Derived 1/1
+JSqlParser complex-only: UPDATE 0/1
+JSqlParser complex-only: IN100 0/1
+JSqlParser complex-only: INSERT100 0/1
+JSqlParser complex-only: IN1000 0/1
+JSqlParser complex-only: INSERT1000 0/1
+JSqlParser complex-only: MIX65 3/65
+All engines passed common-input preflight: 8 fixed shapes and 65 corpus statements
