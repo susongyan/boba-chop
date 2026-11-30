@@ -1,0 +1,43 @@
+{
+  "recorded_utc": "2026-11-30T08:47:17.618103+00:00",
+  "os": "Linux",
+  "release": "6.18.57",
+  "arch": "x86_64",
+  "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+  "allowed_cpus": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "benchmark_cpus": [
+    2,
+    3
+  ],
+  "mem_total": "10206472 kB",
+  "cpu_quota": null,
+  "memory_limit": null,
+  "java": "openjdk version \"21.0.13.1\" 2026-11-17\nOpenJDK Runtime Environment (build 21.0.13.1+2-1-deb13u1-Debian)\nOpenJDK 64-Bit Server VM (build 21.0.13.1+2-1-deb13u1-Debian, mixed mode, sharing)",
+  "jvm_flags": [
+    "-Xms1g",
+    "-Xmx1g",
+    "-XX:+UseG1GC",
+    "-XX:ActiveProcessorCount=2"
+  ],
+  "prewarm_ms": 2500,
+  "warm_ms": 650,
+  "sample_ms": 550,
+  "conditions": {
+    "control": "no injected worker",
+    "pressure": {
+      "workers": 2,
+      "target_duty_per_cpu": 0.5
+    }
+  },
+  "rounds": 2
+}
